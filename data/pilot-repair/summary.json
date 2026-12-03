@@ -1,0 +1,73 @@
+{
+  "plannedAttempts": 15,
+  "totals": {
+    "attempts": 15,
+    "pass": 5,
+    "fail": 10,
+    "errors": 0,
+    "accepted": 5,
+    "duplicates": 0
+  },
+  "byDifficulty": {
+    "tight": {
+      "attempts": 15,
+      "pass": 5,
+      "fail": 10,
+      "errors": 0,
+      "accepted": 5,
+      "duplicates": 0
+    }
+  },
+  "byTask": {
+    "schedule-19": {
+      "attempts": 3,
+      "pass": 1,
+      "fail": 2,
+      "errors": 0,
+      "accepted": 1,
+      "duplicates": 0
+    },
+    "schedule-21": {
+      "attempts": 3,
+      "pass": 1,
+      "fail": 2,
+      "errors": 0,
+      "accepted": 1,
+      "duplicates": 0
+    },
+    "schedule-23": {
+      "attempts": 3,
+      "pass": 0,
+      "fail": 3,
+      "errors": 0,
+      "accepted": 0,
+      "duplicates": 0
+    },
+    "schedule-25": {
+      "attempts": 3,
+      "pass": 1,
+      "fail": 2,
+      "errors": 0,
+      "accepted": 1,
+      "duplicates": 0
+    },
+    "schedule-27": {
+      "attempts": 3,
+      "pass": 2,
+      "fail": 1,
+      "errors": 0,
+      "accepted": 2,
+      "duplicates": 0
+    }
+  },
+  "failureReasons": {
+    "unavailable_slot": 7,
+    "projector": 4,
+    "room_conflict": 4,
+    "unknown_slot": 1,
+    "capacity": 1
+  },
+  "passRate": 0.3333333333333333,
+  "tasksWithPass": 4,
+  "tasksWithPassAndFail": 4
+}

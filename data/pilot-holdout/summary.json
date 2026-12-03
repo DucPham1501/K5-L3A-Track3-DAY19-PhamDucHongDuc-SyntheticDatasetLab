@@ -1,0 +1,69 @@
+{
+  "plannedAttempts": 15,
+  "totals": {
+    "attempts": 15,
+    "pass": 0,
+    "fail": 15,
+    "errors": 0,
+    "accepted": 0,
+    "duplicates": 0
+  },
+  "byDifficulty": {
+    "tight": {
+      "attempts": 15,
+      "pass": 0,
+      "fail": 15,
+      "errors": 0,
+      "accepted": 0,
+      "duplicates": 0
+    }
+  },
+  "byTask": {
+    "schedule-31": {
+      "attempts": 3,
+      "pass": 0,
+      "fail": 3,
+      "errors": 0,
+      "accepted": 0,
+      "duplicates": 0
+    },
+    "schedule-33": {
+      "attempts": 3,
+      "pass": 0,
+      "fail": 3,
+      "errors": 0,
+      "accepted": 0,
+      "duplicates": 0
+    },
+    "schedule-35": {
+      "attempts": 3,
+      "pass": 0,
+      "fail": 3,
+      "errors": 0,
+      "accepted": 0,
+      "duplicates": 0
+    },
+    "schedule-37": {
+      "attempts": 3,
+      "pass": 0,
+      "fail": 3,
+      "errors": 0,
+      "accepted": 0,
+      "duplicates": 0
+    },
+    "schedule-39": {
+      "attempts": 3,
+      "pass": 0,
+      "fail": 3,
+      "errors": 0,
+      "accepted": 0,
+      "duplicates": 0
+    }
+  },
+  "failureReasons": {
+    "room_conflict": 15
+  },
+  "passRate": 0,
+  "tasksWithPass": 0,
+  "tasksWithPassAndFail": 0
+}

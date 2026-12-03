@@ -1,0 +1,117 @@
+{
+  "plannedAttempts": 30,
+  "totals": {
+    "attempts": 30,
+    "pass": 11,
+    "fail": 19,
+    "errors": 0,
+    "accepted": 7,
+    "duplicates": 4
+  },
+  "byDifficulty": {
+    "tight": {
+      "attempts": 15,
+      "pass": 0,
+      "fail": 15,
+      "errors": 0,
+      "accepted": 0,
+      "duplicates": 0
+    },
+    "open": {
+      "attempts": 15,
+      "pass": 11,
+      "fail": 4,
+      "errors": 0,
+      "accepted": 7,
+      "duplicates": 4
+    }
+  },
+  "byTask": {
+    "schedule-19": {
+      "attempts": 3,
+      "pass": 0,
+      "fail": 3,
+      "errors": 0,
+      "accepted": 0,
+      "duplicates": 0
+    },
+    "schedule-20": {
+      "attempts": 3,
+      "pass": 3,
+      "fail": 0,
+      "errors": 0,
+      "accepted": 2,
+      "duplicates": 1
+    },
+    "schedule-21": {
+      "attempts": 3,
+      "pass": 0,
+      "fail": 3,
+      "errors": 0,
+      "accepted": 0,
+      "duplicates": 0
+    },
+    "schedule-22": {
+      "attempts": 3,
+      "pass": 3,
+      "fail": 0,
+      "errors": 0,
+      "accepted": 1,
+      "duplicates": 2
+    },
+    "schedule-23": {
+      "attempts": 3,
+      "pass": 0,
+      "fail": 3,
+      "errors": 0,
+      "accepted": 0,
+      "duplicates": 0
+    },
+    "schedule-24": {
+      "attempts": 3,
+      "pass": 3,
+      "fail": 0,
+      "errors": 0,
+      "accepted": 2,
+      "duplicates": 1
+    },
+    "schedule-25": {
+      "attempts": 3,
+      "pass": 0,
+      "fail": 3,
+      "errors": 0,
+      "accepted": 0,
+      "duplicates": 0
+    },
+    "schedule-26": {
+      "attempts": 3,
+      "pass": 1,
+      "fail": 2,
+      "errors": 0,
+      "accepted": 1,
+      "duplicates": 0
+    },
+    "schedule-27": {
+      "attempts": 3,
+      "pass": 0,
+      "fail": 3,
+      "errors": 0,
+      "accepted": 0,
+      "duplicates": 0
+    },
+    "schedule-28": {
+      "attempts": 3,
+      "pass": 1,
+      "fail": 2,
+      "errors": 0,
+      "accepted": 1,
+      "duplicates": 0
+    }
+  },
+  "failureReasons": {
+    "room_conflict": 19
+  },
+  "passRate": 0.36666666666666664,
+  "tasksWithPass": 5,
+  "tasksWithPassAndFail": 2
+}

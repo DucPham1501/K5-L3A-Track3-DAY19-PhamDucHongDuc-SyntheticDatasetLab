@@ -1,0 +1,123 @@
+{
+  "plannedAttempts": 30,
+  "totals": {
+    "attempts": 30,
+    "pass": 2,
+    "fail": 27,
+    "errors": 1,
+    "accepted": 2,
+    "duplicates": 0
+  },
+  "byDifficulty": {
+    "tight": {
+      "attempts": 15,
+      "pass": 0,
+      "fail": 15,
+      "errors": 0,
+      "accepted": 0,
+      "duplicates": 0
+    },
+    "open": {
+      "attempts": 15,
+      "pass": 2,
+      "fail": 12,
+      "errors": 1,
+      "accepted": 2,
+      "duplicates": 0
+    }
+  },
+  "byTask": {
+    "schedule-19": {
+      "attempts": 3,
+      "pass": 0,
+      "fail": 3,
+      "errors": 0,
+      "accepted": 0,
+      "duplicates": 0
+    },
+    "schedule-20": {
+      "attempts": 3,
+      "pass": 1,
+      "fail": 1,
+      "errors": 1,
+      "accepted": 1,
+      "duplicates": 0
+    },
+    "schedule-21": {
+      "attempts": 3,
+      "pass": 0,
+      "fail": 3,
+      "errors": 0,
+      "accepted": 0,
+      "duplicates": 0
+    },
+    "schedule-22": {
+      "attempts": 3,
+      "pass": 0,
+      "fail": 3,
+      "errors": 0,
+      "accepted": 0,
+      "duplicates": 0
+    },
+    "schedule-23": {
+      "attempts": 3,
+      "pass": 0,
+      "fail": 3,
+      "errors": 0,
+      "accepted": 0,
+      "duplicates": 0
+    },
+    "schedule-24": {
+      "attempts": 3,
+      "pass": 0,
+      "fail": 3,
+      "errors": 0,
+      "accepted": 0,
+      "duplicates": 0
+    },
+    "schedule-25": {
+      "attempts": 3,
+      "pass": 0,
+      "fail": 3,
+      "errors": 0,
+      "accepted": 0,
+      "duplicates": 0
+    },
+    "schedule-26": {
+      "attempts": 3,
+      "pass": 0,
+      "fail": 3,
+      "errors": 0,
+      "accepted": 0,
+      "duplicates": 0
+    },
+    "schedule-27": {
+      "attempts": 3,
+      "pass": 0,
+      "fail": 3,
+      "errors": 0,
+      "accepted": 0,
+      "duplicates": 0
+    },
+    "schedule-28": {
+      "attempts": 3,
+      "pass": 1,
+      "fail": 2,
+      "errors": 0,
+      "accepted": 1,
+      "duplicates": 0
+    }
+  },
+  "failureReasons": {
+    "room_conflict": 16,
+    "invalid_entry": 18,
+    "projector": 4,
+    "missing_group": 18,
+    "invalid_json": 3,
+    "unavailable_slot": 3,
+    "capacity": 6
+  },
+  "passRate": 0.06896551724137931,
+  "tasksWithPass": 2,
+  "tasksWithPassAndFail": 2
+}
